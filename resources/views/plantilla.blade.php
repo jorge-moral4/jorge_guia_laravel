@@ -11,6 +11,13 @@
 
     @include('partials.nav')
 
+     <!-- Fecha actual alineada a la derecha -->
+    <div class="container">
+        <div class="text-end p-2">
+            {{ fechaActual('d/m/Y') }}
+        </div>
+    </div>
+
     <div class="container mt-4">
         @yield('contenido')
     </div>
